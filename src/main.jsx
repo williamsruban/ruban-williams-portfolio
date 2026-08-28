@@ -536,7 +536,7 @@ function App() {
               <a href={P.github} target="_blank">
                 <Github />
                 <span>
-                  GITHUB<b>github.com</b>
+                  GITHUB<b>github.com/williamsruban</b>
                 </span>
                 <ArrowUpRight />
               </a>
