@@ -325,7 +325,7 @@ function App() {
           </button>
         </section>
 
-        <section id="about" className="section about">
+        {/* <section id="about" className="section about">
           <small>01 / PROFILE</small>
           <div className="two">
             <div>
@@ -357,6 +357,60 @@ function App() {
                 <span>
                   Ruban Williams<small>Full-Stack Software Developer</small>
                 </span>
+              </div>
+            </div>
+          </div>
+        </section> */}
+        <section id="about" className="section about">
+          <div className="section-label">01 / PROFILE</div>
+
+          <div className="about-grid">
+            {/* LEFT */}
+            <div className="about-left">
+              <span className="water">01</span>
+
+              <h2>
+                More than code.
+                <br />
+                <em>Business impact.</em>
+              </h2>
+
+              <div className="profile-image-wrapper">
+                <img
+                  src="/profile2.png"
+                  alt="Ruban Williams"
+                  className="profile-image"
+                />
+              </div>
+            </div>
+
+            {/* RIGHT */}
+            <div className="about-copy">
+              <p className="about-intro">
+                I enjoy taking ambiguous requirements and turning them into
+                software that teams can depend on.
+              </p>
+
+              <p>
+                Over 3+ years, I've worked across enterprise applications,
+                compliance, asset management, logistics and taxi-dispatch
+                workflows. My strength is moving comfortably between backend
+                architecture, data, APIs and frontend delivery.
+              </p>
+
+              <p>
+                Today I also contribute beyond implementation — mentoring
+                developers, reviewing code, coordinating with stakeholders and
+                helping teams ship in Agile environments.
+              </p>
+
+              <div className="about-person">
+                <div className="about-avatar">RW</div>
+
+                <div>
+                  <strong>Ruban Williams</strong>
+                  <span>Full-Stack Software Developer</span>
+                </div>
               </div>
             </div>
           </div>
